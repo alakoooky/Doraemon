@@ -1,3 +1,4 @@
-# testrepo
+# Doraemon using Python Turtle
 
-This is the 1st text
+Use python library (turtle) to draw Doraemon outline in sync with doraemon music. 
+- 
